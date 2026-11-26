@@ -136,7 +136,8 @@ void workspace_overview_prepare_output_frame(Monitor *m) {
 	 * output frame. Otherwise an inner scroller commit can be presented on
 	 * another monitor for one frame before the WSOV output refreshes it.
 	 */
-	if (m == wsov.mon && wsov.frame_active && wsov.closing) {
+	if (wsov.frame_active && (wsov.closing || wsov.animating ||
+							  wsov.layout_animating || wsov.scroll_animating)) {
 		wsov_process_frame();
 		return;
 	}
