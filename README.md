@@ -1,4 +1,7 @@
 # Mango, now with global tearing.
+**Mango version:** 0.19.0  
+**Last upstream commit:** [`d51411ce`](https://github.com/mangowm/mango/commit/d51411ceecc2756826caf1bdbc7ce8632360d0da) (fix: intersect grid wsov live clip with monitor)
+
 ### This is a personal fork of mangowm with the express purpose of enabling global tearing, meaning EVERYTHING will tear in regular desktop usage, including the cursor.
 
 > [!NOTE]
